@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>RedeBrazil</title>
     <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
 </head>
 <body>
     <header class="nav">
@@ -21,22 +23,292 @@
             <a href="#">FAQ</a>
         </nav>
 
-        <a href="#" class="cta">Fale pelo WhatsApp</a>
+        <a href="#" class="cta"></i>Fale pelo WhatsApp</a>
         
         <button class="burger"><span></span><span></span><span></span></button>
     </header>
 
-    <section class="hero">
-        <h1>Estrutura empresarial profissional, <span class="em">sem precisar de um escritório físico.</span>
-        
-        
-        </h1>
-        <p>Conte com <span class="em">Endereço Fiscal</span>, <span class="em">Endereço Comercial</span>, e <span class="em">Escritório Virtual</span> em Fortaleza para formalizar seu CNPJ, receber correspondências e atender clientes com credibilidade e economia.</p>
-    </section>
+
+    <!-- HERO - HOME-->
+
+
+<section class="hero" id="inicio">
+
+    <!-- Imagem de fundo -->
+    <div class="hero__background">
+        <img 
+            src="images/hero-redebrasil.jpg" 
+            alt="Equipe profissional trabalhando em um escritório moderno"
+            class="hero__image"
+        >
+    </div>
+
+    <!-- Sobreposição da imagem -->
+    <div class="hero__overlay"></div>
+
+    <!-- Conteúdo principal -->
+    <div class="hero__container">
+
+        <div class="hero__content">
+
+            <!-- Localização -->
+            <div class="hero__location">
+                <span class="hero__location-icon"><i class="fa-solid fa-location-dot"></i></span>
+                Fortaleza - CE | Aldeota
+            </div>
+
+            <!-- Título -->
+            <h1 class="hero__title">
+                Estrutura empresarial
+                <span class="hero__title-highlight">profissional, sem precisar</span>
+                <span>de um escritório físico</span>
+            </h1>
+
+            <!-- Descrição -->
+            <p class="hero__description">
+                Conte com Endereço Fiscal, Endereço Comercial e Escritório Virtual em Fortaleza para formalizar seu CNPJ, receber correspondências e atender clientes com credibilidade e economia.
+            </p>
+
+            <!-- Botões -->
+            <div class="hero__buttons">
+
+                <a href="#servicos" class="hero__button hero__button--primary">
+                    Conheça nossos serviços
+                </a>
+
+                <a 
+                    href="https://wa.me/5585999999999" 
+                    class="hero__button hero__button--whatsapp"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <span class="hero__whatsapp-icon"><i class="fa-brands fa-whatsapp"></i></span>
+                    Solicitar atendimento via WhatsApp
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     SEÇÃO QUEM SOMOS - REDEBRAZIL
+======================================== -->
+
+<section class="about" id="quem-somos">
+
+    <div class="about__container">
+
+        <!-- CONTEÚDO INSTITUCIONAL -->
+        <div class="about__content">
+
+            <span class="about__eyebrow">
+                SOBRE A REDEBRAZIL
+            </span>
+
+            <h2 class="about__title">
+                Base sólida em Fortaleza
+                <span>para quem presta serviços</span>
+            </h2>
+
+            <div class="about__description">
+
+                <p>
+                    A REDEBRAZIL é uma empresa especializada em escritório virtual e domicílio fiscal localizada em Fortaleza. Nossa estrutura foi pensada para profissionais liberais, autônomos e empresas prestadoras de serviços que precisam de regularidade jurídica e imagem corporativa sem arcar com os custos fixos de uma sala comercial própria.
+                </p>
+
+                <p>
+                    Atuamos exclusivamente com negócios de serviços, consultoria e atividades intelectuais não atendemos operações de comércio ou revenda de mercadorias físicas, o que garante foco total nas exigências do seu segmento.
+                </p>
+
+            </div>
+
+            <!-- LINK -->
+            <a href="#servicos" class="about__link">
+                Conheça nossa história e valores
+                <span class="about__link-icon">→</span>
+            </a>
+
+        </div>
+
+        <!-- IMAGEM -->
+        <div class="about__image-wrapper">
+
+            <img
+                src="assets/quem-somos.jpg"
+                alt="Profissionais em reunião de trabalho no escritório da RedeBrazil"
+                class="about__image"
+                loading="lazy"
+            >
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     SEÇÃO SERVIÇOS - REDEBRAZIL
+======================================== -->
+
+<section class="services" id="servicos">
+
+    <div class="services__container">
+
+        <!-- CABEÇALHO DA SEÇÃO -->
+        <div class="services__header">
+
+            <span class="services__eyebrow">
+                NOSSOS SERVIÇOS
+            </span>
+
+            <h2 class="services__title">
+                Soluções completas para
+                <span>estruturar sua empresa</span>
+            </h2>
+
+            <p class="services__subtitle">
+                Escolha os serviços ideais para o momento do seu negócio e conte com suporte ágil do início ao fim.
+            </p>
+
+        </div>
+
+        <!-- GRID DE SERVIÇOS -->
+        <div class="services__grid">
+
+            <!-- CARD 1 - ENDEREÇO FISCAL -->
+            <article class="service-card">
+
+                <div class="service-card__icon">
+                    <i class="fa-solid fa-file-invoice"></i>
+                </div>
+
+                <h3 class="service-card__title">
+                    Endereço Fiscal
+                </h3>
+
+                <p class="service-card__description">
+                    Endereço válido em Fortaleza para abertura ou alteração do seu CNPJ, com documentação regularizada para Junta Comercial, Receita Federal e Prefeitura.
+                </p>
+
+                <a href="#contato" class="service-card__link">
+                    Saiba mais
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </article>
+
+
+            <!-- CARD 2 - ENDEREÇO COMERCIAL -->
+            <article class="service-card">
+
+                <div class="service-card__icon">
+                    <i class="fa-solid fa-briefcase"></i>
+                </div>
+
+                <h3 class="service-card__title">
+                    Endereço Comercial
+                </h3>
+
+                <p class="service-card__description">
+                    Utilize um endereço corporativo de prestígio em cartões, propostas, site e contratos, preservando a privacidade do seu endereço residencial.
+                </p>
+
+                <a href="#contato" class="service-card__link">
+                    Saiba mais
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </article>
+
+
+            <!-- CARD 3 - ESCRITÓRIO VIRTUAL -->
+            <article class="service-card">
+
+                <div class="service-card__icon">
+                    <i class="fa-solid fa-laptop"></i>
+                </div>
+
+                <h3 class="service-card__title">
+                    Escritório Virtual
+                </h3>
+
+                <p class="service-card__description">
+                    Solução integrada com endereço fiscal, comercial e suporte de atendimento para você trabalhar de qualquer lugar com estrutura empresarial.
+                </p>
+
+                <a href="#contato" class="service-card__link">
+                    Saiba mais
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </article>
+
+
+            <!-- CARD 4 - GESTÃO DE CORRESPONDÊNCIAS -->
+            <article class="service-card">
+
+                <div class="service-card__icon">
+                    <i class="fa-solid fa-envelope-open-text"></i>
+                </div>
+
+                <h3 class="service-card__title">
+                    Gestão de Correspondências
+                </h3>
+
+                <p class="service-card__description">
+                    Recebimento organizado de cartas, notificações oficiais e documentos em horário comercial, com aviso imediato para retirada ou envio.
+                </p>
+
+                <a href="#contato" class="service-card__link">
+                    Saiba mais
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </article>
+
+
+            <!-- CARD 5 - ABERTURA E FORMALIZAÇÃO -->
+            <article class="service-card">
+
+                <div class="service-card__icon">
+                    <i class="fa-solid fa-clipboard-check"></i>
+                </div>
+
+                <h3 class="service-card__title">
+                    Abertura e Formalização de Empresas
+                </h3>
+
+                <p class="service-card__description">
+                    Orientação prática para quem está tirando o CNPJ do papel ou migrando para um formato empresarial mais adequado à prestação de serviços.
+                </p>
+
+                <a href="#contato" class="service-card__link">
+                    Saiba mais
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
 
     <div class="overlay">
         <aside class="drawer">
-            <div class="drawer-top"><a href="#" class="logo">RedeBrazil<span>.</span></a>
+            <div class="drawer-top"> <a href="#" class="logo"><img src="assets/logo1-azul.png" alt=""></a>
                 <button class="close">&times;</button>
             </div>
 
