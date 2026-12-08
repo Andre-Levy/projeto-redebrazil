@@ -1763,9 +1763,10 @@ a {
     padding: 65px 22px;
 
     background: linear-gradient(
-        135deg,
-        var(--petroleo),
-        var(--petroleo-escuro)
+        180deg,
+        #003C5D 0%,
+        #003750 55%,
+        #002B40 100%
     );
 
     position: relative;
@@ -1932,7 +1933,29 @@ a {
 
     background-color: var(--petroleo-escuro);
     color: var(--branco);
+     border-top: 1px solid rgba(255, 255, 255, 0.20);
+    position: relative;
 }
+
+.footer::before {
+    content: "";
+
+    position: absolute;
+    top: -1px;
+    left: 10%;
+    width: 80%;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(140, 203, 234, 0.35),
+        transparent
+    );
+
+    pointer-events: none;
+}
+
 
 /* CONTAINER */
 
