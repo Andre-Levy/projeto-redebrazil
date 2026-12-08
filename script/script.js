@@ -1,74 +1,89 @@
 
+
 /* ========================================
-   MENU BURGER - REDEBRAZIL
+   MENU FLUTUANTE - REDEBRAZIL
 ======================================== */
 
-document.addEventListener("DOMContentLoaded", function () {
+const body = document.body;
 
-    const body = document.body;
-    const burger = document.querySelector(".burger");
-    const close = document.querySelector(".close");
-    const overlay = document.querySelector(".overlay");
-    const items = document.querySelectorAll(".item");
+const burger = document.querySelector(".nav__burger");
+const close = document.querySelector(".nav__close");
+const overlay = document.querySelector(".nav__overlay");
+const drawer = document.querySelector(".nav__drawer");
+
+const mobileLinks = document.querySelectorAll(".nav__mobile-link");
 
 
-    // ABRIR E FECHAR MENU
+function toggleMenu(open) {
 
-    function toggle(open) {
-        body.classList.toggle("open", open);
+    body.classList.toggle("menu-open", open);
+
+    burger.setAttribute("aria-expanded", String(open));
+
+    burger.setAttribute(
+        "aria-label",
+        open ? "Fechar menu" : "Abrir menu"
+    );
+
+    drawer.setAttribute("aria-hidden", String(!open));
+    drawer.inert = !open;
+
+}
+
+
+// ABRIR MENU
+
+burger.addEventListener("click", () => {
+    toggleMenu(true);
+});
+
+
+// FECHAR MENU
+
+close.addEventListener("click", () => {
+    toggleMenu(false);
+});
+
+
+// FECHAR CLICANDO FORA DO DRAWER
+
+overlay.addEventListener("click", (event) => {
+
+    if (event.target === overlay) {
+        toggleMenu(false);
     }
 
-
-    if (burger) {
-        burger.addEventListener("click", () => toggle(true));
-    }
-
-    if (close) {
-        close.addEventListener("click", () => toggle(false));
-    }
+});
 
 
-    // FECHAR AO CLICAR FORA DO DRAWER
+// LINKS MOBILE
 
-    if (overlay) {
-        overlay.addEventListener("click", (event) => {
+mobileLinks.forEach(link => {
 
-            if (event.target === overlay) {
-                toggle(false);
-            }
+    link.addEventListener("click", () => {
 
+        mobileLinks.forEach(item => {
+            item.classList.remove("active");
         });
-    }
 
+        link.classList.add("active");
 
-    // SELECIONAR ITEM DO MENU
-
-    items.forEach(item => {
-
-        item.addEventListener("click", () => {
-
-            items.forEach(i => {
-                i.classList.remove("active");
-            });
-
-            item.classList.add("active");
-
-            toggle(false);
-
-        });
+        toggleMenu(false);
 
     });
 
+});
 
-    // FECHAR COM ESC
 
-    document.addEventListener("keydown", e => {
+// FECHAR COM ESC
 
-        if (e.key === "Escape") {
-            toggle(false);
-        }
+document.addEventListener("keydown", event => {
 
-    });
+    if (event.key === "Escape") {
+        toggleMenu(false);
+    }
+
+});
 
 
 
@@ -206,4 +221,4 @@ document.addEventListener("DOMContentLoaded", function () {
 
     }
 
-});
+

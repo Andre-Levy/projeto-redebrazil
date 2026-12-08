@@ -9,24 +9,302 @@
 
 </head>
 <body>
-    <header class="nav">
-        <a href="#" class="logo"><img src="assets/logo1-azul.png" alt=""></a>
+    <!-- ========================================
+     CABEÇALHO - REDEBRAZIL
+======================================== -->
 
-        <nav class="links">
-            <a href="#">Início</a>
-            <a href="#">Quem Somos</a>
-            <a href="#">Serviços</a>
-            <a href="#">Para quem</a>
-            <a href="#">Diferenciais</a>
-            <a href="#">Conteúdos e Dicas</a>
-            <a href="#">Contato</a>
-            <a href="#">FAQ</a>
+<header class="site-header">
+
+    <!-- MENU FLUTUANTE -->
+    <div class="nav">
+
+        <!-- LOGO -->
+        <a href="#inicio" class="nav__logo" aria-label="RedeBrazil - Início">
+            <img src="assets/logo1-branca.png" alt="RedeBrazil">
+        </a>
+
+
+        <!-- NAVEGAÇÃO DESKTOP -->
+        <nav class="nav__links" aria-label="Navegação principal">
+
+            <a href="#inicio" class="nav__link active">
+                Início
+            </a>
+
+            <a href="#quem-somos" class="nav__link">
+                Quem Somos
+            </a>
+
+            <a href="#servicos" class="nav__link">
+                Serviços
+            </a>
+
+            <a href="#para-quem" class="nav__link">
+                Para quem
+            </a>
+
+            <a href="#diferenciais" class="nav__link">
+                Diferenciais
+            </a>
+
+            <a href="#conteudos" class="nav__link">
+                Conteúdos e Dicas
+            </a>
+
+            <a href="#contato" class="nav__link">
+                Contato
+            </a>
+
+            <a href="#faq" class="nav__link">
+                FAQ
+            </a>
+
         </nav>
 
-        <a href="#" class="cta"></i>Fale pelo WhatsApp</a>
-        
-        <button class="burger"><span></span><span></span><span></span></button>
-    </header>
+
+        <!-- BOTÃO WHATSAPP -->
+        <div class="nav__actions">
+
+            <a
+                href="https://wa.me/5585999443180"
+                class="nav__cta"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+
+                <span>Fale pelo WhatsApp</span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square nav__cta-icon"
+                   aria-hidden="true"></i>
+
+            </a>
+
+        </div>
+
+
+        <!-- BOTÃO MOBILE -->
+        <button
+            class="nav__burger"
+            type="button"
+            aria-label="Abrir menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+        >
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- ========================================
+     MENU MOBILE - DRAWER
+======================================== -->
+
+<div class="nav__overlay">
+
+    <aside
+        class="nav__drawer"
+        id="mobile-menu"
+        aria-label="Menu de navegação mobile"
+        aria-hidden="true"
+        inert
+    >
+
+        <!-- CABEÇALHO -->
+        <div class="nav__drawer-header">
+
+            <a href="#inicio" class="nav__logo">
+                <img src="assets/logo1-azul.png" alt="RedeBrazil">
+            </a>
+
+            <button
+                class="nav__close"
+                type="button"
+                aria-label="Fechar menu"
+            >
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+
+        </div>
+
+
+        <!-- INTRODUÇÃO -->
+        <div class="nav__drawer-intro">
+
+            <span>MENU PRINCIPAL</span>
+
+            <p>
+                Explore nossas soluções e conheça a RedeBrazil.
+            </p>
+
+        </div>
+
+
+        <!-- LINKS MOBILE -->
+        <nav class="nav__mobile-links" aria-label="Navegação mobile">
+
+            <a href="#inicio" class="nav__mobile-link active">
+
+                <span class="nav__mobile-icon">
+                    <i class="fa-solid fa-house" aria-hidden="true"></i>
+                </span>
+
+                <span>Início</span>
+
+                <i class="fa-solid fa-chevron-right nav__mobile-arrow"
+                   aria-hidden="true"></i>
+
+            </a>
+
+
+            <a href="#quem-somos" class="nav__mobile-link">
+
+                <span class="nav__mobile-icon">
+                    <i class="fa-solid fa-building" aria-hidden="true"></i>
+                </span>
+
+                <span>Quem Somos</span>
+
+                <i class="fa-solid fa-chevron-right nav__mobile-arrow"
+                   aria-hidden="true"></i>
+
+            </a>
+
+
+            <a href="#servicos" class="nav__mobile-link">
+
+                <span class="nav__mobile-icon">
+                    <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+                </span>
+
+                <span>Serviços</span>
+
+                <i class="fa-solid fa-chevron-right nav__mobile-arrow"
+                   aria-hidden="true"></i>
+
+            </a>
+
+
+            <a href="#para-quem" class="nav__mobile-link">
+
+                <span class="nav__mobile-icon">
+                    <i class="fa-solid fa-users" aria-hidden="true"></i>
+                </span>
+
+                <span>Para quem</span>
+
+                <i class="fa-solid fa-chevron-right nav__mobile-arrow"
+                   aria-hidden="true"></i>
+
+            </a>
+
+
+            <a href="#diferenciais" class="nav__mobile-link">
+
+                <span class="nav__mobile-icon">
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                </span>
+
+                <span>Diferenciais</span>
+
+                <i class="fa-solid fa-chevron-right nav__mobile-arrow"
+                   aria-hidden="true"></i>
+
+            </a>
+
+
+            <a href="#conteudos" class="nav__mobile-link">
+
+                <span class="nav__mobile-icon">
+                    <i class="fa-solid fa-newspaper" aria-hidden="true"></i>
+                </span>
+
+                <span>Conteúdos e Dicas</span>
+
+                <i class="fa-solid fa-chevron-right nav__mobile-arrow"
+                   aria-hidden="true"></i>
+
+            </a>
+
+
+            <a href="#contato" class="nav__mobile-link">
+
+                <span class="nav__mobile-icon">
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                </span>
+
+                <span>Contato</span>
+
+                <i class="fa-solid fa-chevron-right nav__mobile-arrow"
+                   aria-hidden="true"></i>
+
+            </a>
+
+
+            <a href="#faq" class="nav__mobile-link">
+
+                <span class="nav__mobile-icon">
+                    <i class="fa-solid fa-circle-question" aria-hidden="true"></i>
+                </span>
+
+                <span>Perguntas Frequentes</span>
+
+                <i class="fa-solid fa-chevron-right nav__mobile-arrow"
+                   aria-hidden="true"></i>
+
+            </a>
+
+        </nav>
+
+
+        <!-- RODAPÉ DO MENU -->
+        <div class="nav__drawer-footer">
+
+            <div class="nav__drawer-info">
+
+                <span class="nav__drawer-info-icon">
+                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                </span>
+
+                <div>
+                    <strong>Estamos em Fortaleza</strong>
+                    <small>Rua João Carvalho 800 | Aldeota</small>
+                </div>
+
+            </div>
+
+
+            <a
+                href="https://wa.me/5585999443180"
+                class="nav__drawer-cta"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+
+                Fale pelo WhatsApp
+
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+
+            </a>
+
+
+            <p class="nav__drawer-copy">
+                © 2026 RedeBrazil. Todos os direitos reservados.
+            </p>
+
+        </div>
+
+    </aside>
+
+</div>
 
 
     <!-- HERO - HOME-->
@@ -1221,12 +1499,12 @@
                     </a>
 
                     <a
-                        href="#"
+                        href="https://wa.me/5585999443180"
                         target="_blank"
                         rel="noopener noreferrer"
-                        aria-label="Facebook da REDEBRAZIL"
+                        aria-label="WhatsApp da REDEBRAZIL"
                     >
-                        <i class="fa-brands fa-facebook-f"></i>
+                        <i class="fa-brands fa-whatsapp"></i></i>
                     </a>
 
                 </div>
@@ -1402,34 +1680,6 @@
 
 
 
-
-    <div class="overlay">
-        <aside class="drawer">
-            <div class="drawer-top"> <a href="#" class="logo"><img src="assets/logo1-azul.png" alt=""></a>
-                <button class="close">&times;</button>
-            </div>
-
-            
-        <a href="#" class="item active"><i>I</i>Início</a>
-        <a href="#" class="item"><i>Q</i>Quem somos</a>
-        <a href="#" class="item"><i>S</i>Serviços</a>
-        <a href="#" class="item"><i>P</i>Para quem</a>
-        <a href="#" class="item"><i>D</i>Diferenciais</a>
-        <a href="#" class="item"><i>C</i>Conteúdos e dicas</a>
-        <a href="#" class="item"><i>C</i>Contato</a>
-        <a href="#" class="item"><i>F</i>FAQ</a>
-
-
-
-        <div class="profile">
-            <span class="avatar"></span>
-            <div><b>Queiroz</b><small>Desenvolvedor Front-End</small></div>
-        </div>
-
-        <a href="" class="talk">Fale pelo WhatsApp</a>
-        </aside>
-
-    </div>
 
     <script src="script/script.js"></script>
 </body>
