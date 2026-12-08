@@ -1,0 +1,85 @@
+@charset "UTF-8";
+
+
+/* =========================================
+   REDEBRAZIL — SCROLL TRIGGER ANIMATIONS
+========================================= */
+
+/* CONFIGURAÇÃO GERAL */
+
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(45px);
+
+    transition:
+        opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+
+    transition-delay: var(--reveal-delay, 0ms);
+
+    will-change: opacity, transform;
+}
+
+/* ELEMENTO VISÍVEL */
+
+.scroll-reveal.is-visible {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+
+/* =========================================
+   ENTRADA PELA ESQUERDA
+========================================= */
+
+.reveal-left {
+    transform: translateX(-55px);
+}
+
+.reveal-left.is-visible {
+    transform: translateX(0);
+}
+
+
+/* =========================================
+   ENTRADA PELA DIREITA
+========================================= */
+
+.reveal-right {
+    transform: translateX(55px);
+}
+
+.reveal-right.is-visible {
+    transform: translateX(0);
+}
+
+
+/* =========================================
+   ZOOM SUAVE
+========================================= */
+
+.reveal-zoom {
+    transform: scale(0.92);
+}
+
+.reveal-zoom.is-visible {
+    transform: scale(1);
+}
+
+
+/* =========================================
+   ACESSIBILIDADE
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .scroll-reveal,
+    .scroll-reveal.is-visible {
+        opacity: 1;
+        transform: none;
+        transition: none;
+        transition-delay: 0ms;
+        will-change: auto;
+    }
+
+}
