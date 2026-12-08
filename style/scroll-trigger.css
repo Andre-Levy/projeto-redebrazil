@@ -83,3 +83,21 @@
     }
 
 }
+
+
+/* Evita rolagem horizontal causada pelas animações */
+html {
+    overflow-x: clip;
+}
+
+body {
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+/* Fallback para navegadores sem suporte a overflow: clip */
+@supports not (overflow: clip) {
+    body {
+        overflow-x: hidden;
+    }
+}
