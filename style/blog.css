@@ -1,0 +1,1736 @@
+@charset "UTF-8";
+
+
+/* =========================================
+   REDEBRAZIL - PÁGINA DE CONTEÚDOS
+   Arquivo: blog.css
+========================================= */
+
+
+/* =========================================
+   1. VARIÁVEIS E CONFIGURAÇÕES GERAIS
+========================================= */
+
+:root {
+    --blog-petroleo: #003C5D;
+    --blog-azul: #347493;
+    --blog-azul-claro: #EAF2F6;
+    --blog-branco: #FFFFFF;
+    --blog-cinza: #F4F6F7;
+    --blog-texto: #263746;
+    --blog-texto-secundario: #6B7B87;
+    --blog-borda: #E5EAEE;
+    --blog-verde: #64AB48;
+
+    --blog-radius: 14px;
+    --blog-radius-grande: 20px;
+
+    --blog-sombra:
+        0 8px 30px rgba(0, 40, 65, 0.07);
+
+    --blog-sombra-hover:
+        0 14px 35px rgba(0, 40, 65, 0.12);
+
+    --blog-transicao: 0.3s ease;
+}
+
+
+/* =========================================
+   2. CONFIGURAÇÕES GERAIS
+========================================= */
+
+.blog-page {
+    width: 100%;
+    overflow: clip;
+    background: var(--blog-branco);
+    color: var(--blog-texto);
+    font-family: 'Poppins', sans-serif;
+}
+
+.blog-page *,
+.blog-footer * {
+    box-sizing: border-box;
+}
+
+.blog-page a {
+    text-decoration: none;
+}
+
+.blog-page button,
+.blog-page input,
+.blog-page select {
+    font: inherit;
+}
+
+.blog-page img,
+.blog-footer img {
+    display: block;
+    max-width: 100%;
+}
+
+.blog-page button {
+    cursor: pointer;
+}
+
+.blog-page button:focus-visible,
+.blog-page a:focus-visible,
+.blog-page input:focus-visible,
+.blog-page select:focus-visible {
+    outline: 3px solid rgba(52, 116, 147, 0.45);
+    outline-offset: 3px;
+}
+
+
+/* Classe para leitores de tela */
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+
+/* =========================================
+   3. HERO DO BLOG
+========================================= */
+
+.blog-hero {
+    position: relative;
+    width: 100%;
+
+    padding: 155px 0 85px;
+
+    background:
+        linear-gradient(
+            120deg,
+            #003C5D 0%,
+            #064D70 55%,
+            #347493 100%
+        );
+
+    overflow: hidden;
+}
+
+
+/* Elementos decorativos */
+
+.blog-hero::before {
+    content: "";
+    position: absolute;
+
+    width: 520px;
+    height: 520px;
+
+    top: -280px;
+    right: -100px;
+
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.blog-hero::after {
+    content: "";
+    position: absolute;
+
+    width: 360px;
+    height: 360px;
+
+    bottom: -250px;
+    left: 8%;
+
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+
+.blog-hero__container {
+    position: relative;
+    z-index: 1;
+
+    width: 88%;
+    max-width: 1250px;
+
+    margin: 0 auto;
+}
+
+
+.blog-hero__content {
+    max-width: 760px;
+    margin-bottom: 38px;
+}
+
+
+.blog-hero__eyebrow {
+    display: inline-block;
+
+    margin-bottom: 18px;
+
+    color: #A9D4E7;
+
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+
+.blog-hero__title {
+    max-width: 760px;
+
+    margin: 0 0 20px;
+
+    color: var(--blog-branco);
+
+    font-size: clamp(34px, 4.2vw, 55px);
+    font-weight: 600;
+    line-height: 1.18;
+    letter-spacing: -1.5px;
+}
+
+
+.blog-hero__title span {
+    display: block;
+    color: #A9D4E7;
+}
+
+
+.blog-hero__description {
+    max-width: 650px;
+
+    margin: 0;
+
+    color: rgba(255, 255, 255, 0.82);
+
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   4. CAMPO DE PESQUISA
+========================================= */
+
+.blog-search {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    width: 100%;
+    max-width: 760px;
+    min-height: 68px;
+
+    padding: 9px 10px 9px 23px;
+
+    background: var(--blog-branco);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 12px;
+
+    box-shadow: 0 12px 35px rgba(0, 20, 35, 0.15);
+}
+
+
+.blog-search > i {
+    color: var(--blog-azul);
+    font-size: 18px;
+}
+
+
+.blog-search input {
+    flex: 1;
+    min-width: 0;
+
+    height: 48px;
+
+    padding: 0;
+
+    color: var(--blog-texto);
+    background: transparent;
+
+    border: none;
+    outline: none;
+
+    font-size: 14px;
+}
+
+
+.blog-search input::placeholder {
+    color: #9AA8B2;
+}
+
+
+.blog-search input:focus-visible {
+    outline: none;
+}
+
+
+.blog-search button {
+    min-height: 48px;
+
+    padding: 0 25px;
+
+    color: var(--blog-branco);
+    background: var(--blog-petroleo);
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    transition: var(--blog-transicao);
+}
+
+
+.blog-search button:hover {
+    background: var(--blog-azul);
+}
+
+
+/* =========================================
+   5. ÁREA PRINCIPAL DOS CONTEÚDOS
+========================================= */
+
+.blog-content {
+    width: 100%;
+    padding: 85px 0 100px;
+
+    background: var(--blog-cinza);
+}
+
+
+.blog-content__container {
+    width: 88%;
+    max-width: 1250px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   6. CABEÇALHO DAS CATEGORIAS
+========================================= */
+
+.blog-categories {
+    margin-bottom: 55px;
+}
+
+
+.blog-categories__header {
+    margin-bottom: 23px;
+}
+
+
+.blog-categories__eyebrow {
+    display: block;
+
+    margin-bottom: 9px;
+
+    color: var(--blog-azul);
+
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.8px;
+}
+
+
+.blog-categories__title {
+    margin: 0;
+
+    color: var(--blog-petroleo);
+
+    font-size: clamp(22px, 2.5vw, 29px);
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+
+/* Lista de categorias */
+
+.blog-categories__list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.blog-category {
+    min-height: 42px;
+
+    padding: 0 19px;
+
+    color: #657582;
+    background: var(--blog-branco);
+
+    border: 1px solid var(--blog-borda);
+    border-radius: 50px;
+
+    font-size: 12px;
+    font-weight: 500;
+
+    transition: var(--blog-transicao);
+}
+
+
+.blog-category:hover {
+    color: var(--blog-petroleo);
+    border-color: var(--blog-azul);
+}
+
+
+.blog-category.active {
+    color: var(--blog-branco);
+    background: var(--blog-petroleo);
+    border-color: var(--blog-petroleo);
+}
+
+
+/* =========================================
+   7. ARTIGO EM DESTAQUE
+========================================= */
+
+.blog-featured {
+    display: grid;
+    grid-template-columns: 1.08fr 0.92fr;
+
+    width: 100%;
+    min-height: 390px;
+
+    margin-bottom: 90px;
+
+    background: var(--blog-branco);
+    border: 1px solid var(--blog-borda);
+    border-radius: var(--blog-radius-grande);
+
+    overflow: hidden;
+
+    box-shadow: var(--blog-sombra);
+}
+
+
+.blog-featured__image {
+    position: relative;
+    min-height: 390px;
+    overflow: hidden;
+}
+
+
+.blog-featured__image img {
+    width: 100%;
+    height: 100%;
+
+    min-height: 390px;
+
+    object-fit: cover;
+
+    transition: transform 0.6s ease;
+}
+
+
+.blog-featured:hover .blog-featured__image img {
+    transform: scale(1.04);
+}
+
+
+.blog-featured__label {
+    position: absolute;
+    top: 22px;
+    left: 22px;
+
+    padding: 9px 15px;
+
+    color: var(--blog-branco);
+    background: var(--blog-petroleo);
+
+    border-radius: 5px;
+
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+
+.blog-featured__content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+
+    padding: 45px 45px;
+}
+
+
+.blog-featured__category {
+    display: inline-block;
+
+    margin-bottom: 16px;
+
+    color: var(--blog-azul);
+
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+
+.blog-featured__date {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-bottom: 17px;
+
+    color: var(--blog-texto-secundario);
+
+    font-size: 11px;
+}
+
+
+.blog-featured__date i {
+    color: var(--blog-azul);
+}
+
+
+.blog-featured__title {
+    margin: 0 0 17px;
+
+    color: var(--blog-petroleo);
+
+    font-size: clamp(22px, 2.2vw, 29px);
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: -0.5px;
+}
+
+
+.blog-featured__description {
+    margin: 0 0 25px;
+
+    color: var(--blog-texto-secundario);
+
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.9;
+}
+
+
+.blog-featured__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--blog-petroleo);
+
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: var(--blog-transicao);
+}
+
+
+.blog-featured__link i {
+    transition: transform var(--blog-transicao);
+}
+
+
+.blog-featured__link:hover {
+    color: var(--blog-azul);
+}
+
+
+.blog-featured__link:hover i {
+    transform: translateX(5px);
+}
+
+
+/* =========================================
+   8. CABEÇALHO DA LISTAGEM
+========================================= */
+
+.blog-list-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 25px;
+
+    margin-bottom: 30px;
+}
+
+
+.blog-list-header__eyebrow {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: var(--blog-azul);
+
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.8px;
+}
+
+
+.blog-list-header__title {
+    margin: 0 0 8px;
+
+    color: var(--blog-petroleo);
+
+    font-size: 28px;
+    font-weight: 600;
+}
+
+
+.blog-list-header__description {
+    margin: 0;
+
+    color: var(--blog-texto-secundario);
+
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* Ordenação */
+
+.blog-sort {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    flex-shrink: 0;
+}
+
+
+.blog-sort label {
+    color: var(--blog-texto-secundario);
+
+    font-size: 11px;
+    font-weight: 500;
+}
+
+
+.blog-sort select {
+    min-height: 43px;
+
+    padding: 0 35px 0 14px;
+
+    color: var(--blog-petroleo);
+    background-color: var(--blog-branco);
+
+    border: 1px solid var(--blog-borda);
+    border-radius: 8px;
+
+    font-size: 11px;
+    font-weight: 500;
+
+    cursor: pointer;
+}
+
+
+/* =========================================
+   9. LAYOUT DOS ARTIGOS E SIDEBAR
+========================================= */
+
+.blog-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 285px;
+    align-items: start;
+    gap: 35px;
+}
+
+
+.blog-list {
+    min-width: 0;
+}
+
+
+/* =========================================
+   10. GRADE DE ARTIGOS
+========================================= */
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+
+.blog-card {
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    background: var(--blog-branco);
+    border: 1px solid var(--blog-borda);
+    border-radius: var(--blog-radius);
+
+    overflow: hidden;
+
+    box-shadow: 0 4px 18px rgba(0, 40, 65, 0.035);
+
+    transition:
+        transform var(--blog-transicao),
+        box-shadow var(--blog-transicao);
+}
+
+
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--blog-sombra-hover);
+}
+
+
+/* Imagem */
+
+.blog-card__image {
+    display: block;
+
+    position: relative;
+
+    width: 100%;
+    height: 215px;
+
+    overflow: hidden;
+    background: #E8EEF1;
+}
+
+
+.blog-card__image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.6s ease;
+}
+
+
+.blog-card:hover .blog-card__image img {
+    transform: scale(1.05);
+}
+
+
+/* Conteúdo */
+
+.blog-card__content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    flex: 1;
+
+    padding: 23px 23px 20px;
+}
+
+
+.blog-card__category {
+    display: inline-block;
+
+    margin-bottom: 12px;
+
+    color: var(--blog-azul);
+
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+}
+
+
+.blog-card__title {
+    margin: 0 0 12px;
+
+    color: var(--blog-petroleo);
+
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+
+.blog-card__title a {
+    color: inherit;
+    transition: color var(--blog-transicao);
+}
+
+
+.blog-card__title a:hover {
+    color: var(--blog-azul);
+}
+
+
+.blog-card__description {
+    margin: 0 0 23px;
+
+    color: var(--blog-texto-secundario);
+
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.85;
+}
+
+
+/* Rodapé do card */
+
+.blog-card__footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    width: 100%;
+
+    margin-top: auto;
+    padding-top: 17px;
+
+    border-top: 1px solid var(--blog-borda);
+}
+
+
+.blog-card__date {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    color: #8996A0;
+
+    font-size: 10px;
+}
+
+
+.blog-card__date i {
+    color: var(--blog-azul);
+}
+
+
+.blog-card__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    color: var(--blog-petroleo);
+
+    font-size: 11px;
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    transition: var(--blog-transicao);
+}
+
+
+.blog-card__link:hover {
+    color: var(--blog-azul);
+}
+
+
+.blog-card__link i {
+    transition: transform var(--blog-transicao);
+}
+
+
+.blog-card__link:hover i {
+    transform: translateX(4px);
+}
+
+
+/* =========================================
+   11. MENSAGEM SEM RESULTADOS
+========================================= */
+
+.blog-empty {
+    padding: 65px 25px;
+
+    text-align: center;
+
+    background: var(--blog-branco);
+    border: 1px solid var(--blog-borda);
+    border-radius: var(--blog-radius);
+}
+
+
+.blog-empty > i {
+    margin-bottom: 20px;
+
+    color: var(--blog-azul);
+    font-size: 35px;
+}
+
+
+.blog-empty h3 {
+    margin: 0 0 10px;
+
+    color: var(--blog-petroleo);
+
+    font-size: 20px;
+}
+
+
+.blog-empty p {
+    margin: 0;
+
+    color: var(--blog-texto-secundario);
+
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+.blog-empty[hidden] {
+    display: none;
+}
+
+
+/* =========================================
+   12. PAGINAÇÃO
+========================================= */
+
+.blog-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    margin-top: 45px;
+}
+
+
+.blog-pagination button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    color: var(--blog-texto-secundario);
+    background: var(--blog-branco);
+
+    border: 1px solid var(--blog-borda);
+    border-radius: 8px;
+
+    font-size: 12px;
+    font-weight: 500;
+
+    transition: var(--blog-transicao);
+}
+
+
+.blog-pagination button:hover:not(:disabled) {
+    color: var(--blog-branco);
+    background: var(--blog-azul);
+    border-color: var(--blog-azul);
+}
+
+
+.blog-pagination button.active {
+    color: var(--blog-branco);
+    background: var(--blog-petroleo);
+    border-color: var(--blog-petroleo);
+}
+
+
+.blog-pagination button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+
+.blog-pagination__dots {
+    color: var(--blog-texto-secundario);
+    font-size: 14px;
+}
+
+
+/* =========================================
+   13. BARRA LATERAL
+========================================= */
+
+.blog-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+
+    min-width: 0;
+}
+
+
+/* Apresentação */
+
+.blog-sidebar__about {
+    padding: 28px 25px;
+
+    color: var(--blog-branco);
+    background:
+        linear-gradient(
+            145deg,
+            var(--blog-petroleo),
+            var(--blog-azul)
+        );
+
+    border-radius: var(--blog-radius);
+
+    overflow: hidden;
+    position: relative;
+}
+
+
+.blog-sidebar__about::after {
+    content: "";
+
+    position: absolute;
+
+    width: 160px;
+    height: 160px;
+
+    right: -75px;
+    bottom: -80px;
+
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+
+.blog-sidebar__eyebrow {
+    display: block;
+
+    margin-bottom: 13px;
+
+    color: #A9D4E7;
+
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.6px;
+}
+
+
+.blog-sidebar__about h3 {
+    margin: 0 0 13px;
+
+    color: var(--blog-branco);
+
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.45;
+}
+
+
+.blog-sidebar__about p {
+    margin: 0 0 20px;
+
+    color: rgba(255, 255, 255, 0.78);
+
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+
+.blog-sidebar__about a {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    color: var(--blog-branco);
+
+    font-size: 11px;
+    font-weight: 600;
+
+    transition: var(--blog-transicao);
+}
+
+
+.blog-sidebar__about a:hover {
+    gap: 14px;
+}
+
+
+/* Caixas da sidebar */
+
+.blog-sidebar__box {
+    padding: 25px 22px;
+
+    background: var(--blog-branco);
+    border: 1px solid var(--blog-borda);
+    border-radius: var(--blog-radius);
+
+    box-shadow: 0 4px 18px rgba(0, 40, 65, 0.035);
+}
+
+
+.blog-sidebar__title {
+    margin: 0 0 20px;
+    padding-bottom: 15px;
+
+    color: var(--blog-petroleo);
+
+    border-bottom: 1px solid var(--blog-borda);
+
+    font-size: 15px;
+    font-weight: 600;
+}
+
+
+/* Categorias da sidebar */
+
+.blog-sidebar__categories {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+
+    padding: 0;
+    margin: 0;
+
+    list-style: none;
+}
+
+
+.blog-sidebar__categories li {
+    border-bottom: 1px solid #F0F2F4;
+}
+
+
+.blog-sidebar__categories li:last-child {
+    border-bottom: none;
+}
+
+
+.blog-sidebar__categories button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    width: 100%;
+    min-height: 43px;
+
+    padding: 5px 0;
+
+    color: var(--blog-texto-secundario);
+    background: transparent;
+
+    border: none;
+
+    text-align: left;
+
+    font-size: 11px;
+
+    transition: var(--blog-transicao);
+}
+
+
+.blog-sidebar__categories button:hover {
+    color: var(--blog-azul);
+    padding-left: 5px;
+}
+
+
+.blog-sidebar__categories button i {
+    color: #A7B3BC;
+    font-size: 9px;
+}
+
+
+/* Artigos em destaque na sidebar */
+
+.blog-sidebar__post {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    margin-bottom: 17px;
+    padding-bottom: 17px;
+
+    border-bottom: 1px solid #F0F2F4;
+}
+
+
+.blog-sidebar__post:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+
+.blog-sidebar__post img {
+    flex-shrink: 0;
+
+    width: 75px;
+    height: 68px;
+
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+
+.blog-sidebar__post > span {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+
+.blog-sidebar__post small {
+    color: var(--blog-azul);
+
+    font-size: 8px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+}
+
+
+.blog-sidebar__post strong {
+    color: var(--blog-petroleo);
+
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 1.55;
+
+    transition: color var(--blog-transicao);
+}
+
+
+.blog-sidebar__post:hover strong {
+    color: var(--blog-azul);
+}
+
+
+/* Contato */
+
+.blog-sidebar__contact {
+    padding: 27px 23px;
+
+    background: var(--blog-azul-claro);
+    border: 1px solid #D9E8EF;
+    border-radius: var(--blog-radius);
+
+    text-align: center;
+}
+
+
+.blog-sidebar__contact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+
+    margin: 0 auto 15px;
+
+    color: var(--blog-branco);
+    background: var(--blog-verde);
+
+    border-radius: 50%;
+
+    font-size: 23px;
+}
+
+
+.blog-sidebar__contact h3 {
+    margin: 0 0 10px;
+
+    color: var(--blog-petroleo);
+
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+
+.blog-sidebar__contact p {
+    margin: 0 0 19px;
+
+    color: var(--blog-texto-secundario);
+
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+
+.blog-sidebar__contact > a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    min-height: 43px;
+    padding: 10px 13px;
+
+    color: var(--blog-branco);
+    background: var(--blog-petroleo);
+
+    border-radius: 7px;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    transition: var(--blog-transicao);
+}
+
+
+.blog-sidebar__contact > a:hover {
+    background: var(--blog-azul);
+}
+
+
+/* =========================================
+   14. RODAPÉ
+========================================= */
+
+.blog-footer {
+    width: 100%;
+    padding: 55px 0 30px;
+
+    color: var(--blog-branco);
+    background: #002E48;
+}
+
+
+.blog-footer__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 88%;
+    max-width: 1250px;
+
+    margin: 0 auto;
+    text-align: center;
+}
+
+
+.blog-footer__logo {
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+
+.blog-footer__logo img {
+    width: 180px;
+    max-height: 65px;
+
+    object-fit: contain;
+}
+
+
+.blog-footer__container > p {
+    margin: 0 0 27px;
+
+    color: rgba(255, 255, 255, 0.7);
+
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+.blog-footer__links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+
+    margin-bottom: 30px;
+}
+
+
+.blog-footer__links a {
+    color: rgba(255, 255, 255, 0.8);
+
+    font-size: 11px;
+    font-weight: 500;
+
+    transition: color var(--blog-transicao);
+}
+
+
+.blog-footer__links a:hover {
+    color: #A9D4E7;
+}
+
+
+.blog-footer__copy {
+    display: block;
+
+    width: 100%;
+
+    padding-top: 22px;
+
+    color: rgba(255, 255, 255, 0.5);
+
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+
+    font-size: 10px;
+}
+
+
+/* =========================================
+   15. RESPONSIVIDADE - NOTEBOOKS
+========================================= */
+
+@media (max-width: 1200px) {
+
+    .blog-content__container,
+    .blog-hero__container,
+    .blog-footer__container {
+        width: 90%;
+    }
+
+    .blog-layout {
+        grid-template-columns: minmax(0, 1fr) 260px;
+        gap: 25px;
+    }
+
+    .blog-featured__content {
+        padding: 35px;
+    }
+
+    .blog-card__image {
+        height: 190px;
+    }
+
+}
+
+
+/* =========================================
+   16. RESPONSIVIDADE - TABLETS
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .blog-hero {
+        padding-top: 145px;
+    }
+
+    .blog-layout {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .blog-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .blog-sidebar {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+    }
+
+    .blog-sidebar__about {
+        min-height: 100%;
+    }
+
+    .blog-featured {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+
+/* =========================================
+   17. RESPONSIVIDADE - TABLETS MENORES
+========================================= */
+
+@media (max-width: 768px) {
+
+    .blog-hero {
+        padding: 130px 0 65px;
+    }
+
+    .blog-hero__content {
+        margin-bottom: 28px;
+    }
+
+    .blog-hero__title {
+        font-size: 38px;
+        letter-spacing: -1px;
+    }
+
+    .blog-hero__description {
+        font-size: 13px;
+    }
+
+    .blog-content {
+        padding: 65px 0 75px;
+    }
+
+    .blog-categories {
+        margin-bottom: 40px;
+    }
+
+    .blog-featured {
+        grid-template-columns: 1fr;
+        margin-bottom: 65px;
+    }
+
+    .blog-featured__image {
+        min-height: 280px;
+        max-height: 340px;
+    }
+
+    .blog-featured__image img {
+        min-height: 280px;
+    }
+
+    .blog-featured__content {
+        padding: 30px;
+    }
+
+    .blog-featured__title {
+        font-size: 25px;
+    }
+
+    .blog-list-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .blog-sort {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .blog-sort select {
+        flex: 1;
+        max-width: 210px;
+    }
+
+    .blog-sidebar {
+        gap: 18px;
+    }
+
+}
+
+
+/* =========================================
+   18. RESPONSIVIDADE - CELULARES
+========================================= */
+
+@media (max-width: 576px) {
+
+    .blog-hero {
+        padding: 115px 0 55px;
+    }
+
+    .blog-hero__container,
+    .blog-content__container,
+    .blog-footer__container {
+        width: 90%;
+    }
+
+    .blog-hero__eyebrow {
+        margin-bottom: 13px;
+        font-size: 10px;
+    }
+
+    .blog-hero__title {
+        font-size: 32px;
+        line-height: 1.25;
+    }
+
+    .blog-hero__description {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+
+    /* Pesquisa */
+
+    .blog-search {
+        gap: 10px;
+
+        min-height: 58px;
+        padding: 7px 8px 7px 15px;
+    }
+
+    .blog-search > i {
+        font-size: 15px;
+    }
+
+    .blog-search input {
+        height: 42px;
+        font-size: 11px;
+    }
+
+    .blog-search button {
+        min-height: 42px;
+        padding: 0 13px;
+
+        font-size: 10px;
+    }
+
+
+    /* Categorias */
+
+    .blog-categories__title {
+        font-size: 21px;
+    }
+
+    .blog-categories__list {
+        gap: 8px;
+    }
+
+    .blog-category {
+        min-height: 38px;
+        padding: 0 13px;
+
+        font-size: 10px;
+    }
+
+
+    /* Destaque */
+
+    .blog-featured__image {
+        min-height: 220px;
+    }
+
+    .blog-featured__image img {
+        min-height: 220px;
+    }
+
+    .blog-featured__label {
+        top: 15px;
+        left: 15px;
+
+        padding: 8px 12px;
+        font-size: 9px;
+    }
+
+    .blog-featured__content {
+        padding: 25px 22px;
+    }
+
+    .blog-featured__title {
+        font-size: 22px;
+    }
+
+    .blog-featured__description {
+        font-size: 12px;
+    }
+
+
+    /* Listagem */
+
+    .blog-list-header__title {
+        font-size: 24px;
+    }
+
+    .blog-list-header__description {
+        font-size: 11px;
+    }
+
+    .blog-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .blog-card__image {
+        height: 220px;
+    }
+
+    .blog-card__content {
+        padding: 22px 20px;
+    }
+
+    .blog-card__title {
+        font-size: 17px;
+    }
+
+    .blog-card__description {
+        font-size: 11px;
+    }
+
+
+    /* Sidebar */
+
+    .blog-sidebar {
+        grid-template-columns: 1fr;
+    }
+
+    .blog-sidebar__about {
+        padding: 27px 23px;
+    }
+
+    .blog-sidebar__box {
+        padding: 23px 20px;
+    }
+
+
+    /* Paginação */
+
+    .blog-pagination {
+        gap: 5px;
+        margin-top: 35px;
+    }
+
+    .blog-pagination button {
+        width: 35px;
+        height: 35px;
+
+        font-size: 10px;
+    }
+
+
+    /* Rodapé */
+
+    .blog-footer {
+        padding: 45px 0 25px;
+    }
+
+    .blog-footer__links {
+        gap: 15px 20px;
+    }
+
+    .blog-footer__links a {
+        font-size: 10px;
+    }
+
+}
+
+
+/* =========================================
+   19. CELULARES PEQUENOS
+========================================= */
+
+@media (max-width: 380px) {
+
+    .blog-hero__title {
+        font-size: 28px;
+    }
+
+    .blog-search {
+        gap: 7px;
+        padding-left: 11px;
+    }
+
+    .blog-search input {
+        font-size: 10px;
+    }
+
+    .blog-search button {
+        padding: 0 10px;
+        font-size: 9px;
+    }
+
+    .blog-card__footer {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+}
