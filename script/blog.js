@@ -116,23 +116,24 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // PESQUISA PELO FORMULÁRIO
     if (searchForm) {
-        searchForm.addEventListener("submit", (event) => {
-            event.preventDefault();
+    searchForm.addEventListener("submit", (event) => {
+        event.preventDefault();
 
-            searchTerm = searchInput ? searchInput.value : "";
+        searchTerm = searchInput ? searchInput.value : "";
 
-            updateBlog();
-        });
-    }
+        updateBlog();
 
-    // PESQUISA EM TEMPO REAL
-    if (searchInput) {
-        searchInput.addEventListener("input", () => {
-            searchTerm = searchInput.value;
+        // ROLA ATÉ A SEÇÃO DOS ARTIGOS
+        const articlesSection = document.querySelector("#blogGrid");
 
-            updateBlog();
-        });
-    }
+        if (articlesSection) {
+            articlesSection.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+        }
+    });
+}
 
     // ORDENAÇÃO
     if (sortSelect) {

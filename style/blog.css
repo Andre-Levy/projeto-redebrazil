@@ -1734,3 +1734,13 @@
     }
 
 }
+
+
+
+
+
+/* AJUSTE DA ROLAGEM COM MENU FIXO */
+
+#blogGrid {
+    scroll-margin-top: 350px;
+}
