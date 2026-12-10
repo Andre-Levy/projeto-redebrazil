@@ -638,37 +638,48 @@ body.menu-open .nav__drawer {
     text-align: center;
 }
 
-/* AJUSTE DA BARRA DE ROLAGEM DO MENU */
 
+
+
+/* PAINEL DO MENU */
 .nav__drawer {
+    overflow: hidden;
+    border-radius: 25px;
+}
+
+/* ÁREA INTERNA COM ROLAGEM */
+.nav__drawer-scroll {
+    width: calc(100% - -15px);
+    height: 100%;
     box-sizing: border-box;
-    overflow-x: hidden;
+
     overflow-y: auto;
-    scrollbar-gutter: stable;
+    overflow-x: hidden;
+
+    padding-right: 8px;
 
     scrollbar-width: thin;
     scrollbar-color: #C5D8E2 transparent;
 }
 
-/* Chrome, Edge e Safari */
-.nav__drawer::-webkit-scrollbar {
-    width: 8px;
+/* CHROME, EDGE E SAFARI */
+.nav__drawer-scroll::-webkit-scrollbar {
+    width: 5px;
 }
 
-.nav__drawer::-webkit-scrollbar-track {
+.nav__drawer-scroll::-webkit-scrollbar-track {
     background: transparent;
-    margin: 22px 0;
 }
 
-.nav__drawer::-webkit-scrollbar-thumb {
+.nav__drawer-scroll::-webkit-scrollbar-thumb {
     background: #C5D8E2;
-    border: 2px solid #FFFFFF;
     border-radius: 20px;
 }
 
-.nav__drawer::-webkit-scrollbar-thumb:hover {
+.nav__drawer-scroll::-webkit-scrollbar-thumb:hover {
     background: #347493;
 }
+
 
 
 
@@ -3717,6 +3728,8 @@ body.menu-open .nav__drawer {
     }
 
 }
+
+
 
 
 
