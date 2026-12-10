@@ -1,0 +1,927 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Confira nossos conteúdos e dicas sobre estrutura empresarial, endereço fiscal e escritório virtual.">
+
+    <title>Artigo | RedeBrazil</title>
+
+    <!-- CSS PRINCIPAL -->
+    <link rel="stylesheet" href="../style/style.css">
+
+    <!-- CSS DA PÁGINA DO ARTIGO -->
+    <link rel="stylesheet" href="../style/artigo.css">
+
+    <!-- FONT AWESOME -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer"
+    >
+
+</head>
+
+<body>
+
+    <!-- ========================================
+         CABEÇALHO - REDEBRAZIL
+    ======================================== -->
+
+    <header class="site-header">
+
+        <div class="nav">
+
+            <!-- LOGO -->
+            <a href="index.html#inicio"
+               class="nav__logo"
+               aria-label="RedeBrazil - Início">
+
+                <img src="../assets/logo1-branca.png" alt="RedeBrazil">
+
+            </a>
+
+
+            <!-- NAVEGAÇÃO DESKTOP -->
+            <nav class="nav__links" aria-label="Navegação principal">
+
+                <a href="index.html#inicio" class="nav__link">
+                    Início
+                </a>
+
+                <a href="index.html#quem-somos" class="nav__link">
+                    Quem Somos
+                </a>
+
+                <a href="index.html#servicos" class="nav__link">
+                    Serviços
+                </a>
+
+                <a href="index.html#para-quem" class="nav__link">
+                    Para quem
+                </a>
+
+                <a href="index.html#diferenciais" class="nav__link">
+                    Diferenciais
+                </a>
+
+                <a href="blog.html" class="nav__link active">
+                    Conteúdos e Dicas
+                </a>
+
+                <a href="index.html#contato" class="nav__link">
+                    Contato
+                </a>
+
+                <a href="index.html#faq" class="nav__link">
+                    FAQ
+                </a>
+
+            </nav>
+
+
+            <!-- WHATSAPP -->
+            <div class="nav__actions">
+
+                <a
+                    href="https://wa.me/5585999443180"
+                    class="nav__cta"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                    <span>Fale pelo WhatsApp</span>
+
+                    <i class="fa-solid fa-arrow-up-right-from-square nav__cta-icon"></i>
+
+                </a>
+
+            </div>
+
+
+            <!-- BOTÃO MOBILE -->
+            <button
+                class="nav__burger"
+                type="button"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="mobile-menu"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ========================================
+         MENU MOBILE - DRAWER
+    ======================================== -->
+
+    <div class="nav__overlay">
+
+        <aside
+            class="nav__drawer"
+            id="mobile-menu"
+            aria-label="Menu de navegação mobile"
+            aria-hidden="true"
+            inert
+        >
+
+            <div class="nav__drawer-scroll">
+
+                <!-- CABEÇALHO -->
+                <div class="nav__drawer-header">
+
+                    <a href="index.html#inicio" class="nav__logo">
+
+                        <img src="../assets/logo1-azul.png" alt="RedeBrazil">
+
+                    </a>
+
+                    <button
+                        class="nav__close"
+                        type="button"
+                        aria-label="Fechar menu"
+                    >
+
+                        <i class="fa-solid fa-xmark"></i>
+
+                    </button>
+
+                </div>
+
+
+                <!-- INTRODUÇÃO -->
+                <div class="nav__drawer-intro">
+
+                    <span>NAVEGUE PELA REDEBRAZIL</span>
+
+                    <p>
+                        Conheça nossas soluções e encontre a estrutura ideal para o seu negócio.
+                    </p>
+
+                </div>
+
+
+                <!-- LINKS -->
+                <nav class="nav__mobile-links" aria-label="Navegação mobile">
+
+                    <a href="index.html#inicio" class="nav__mobile-link">
+
+                        <span class="nav__mobile-icon">
+                            <i class="fa-solid fa-house"></i>
+                        </span>
+
+                        <span>Início</span>
+
+                        <i class="fa-solid fa-chevron-right nav__mobile-arrow"></i>
+
+                    </a>
+
+
+                    <a href="index.html#quem-somos" class="nav__mobile-link">
+
+                        <span class="nav__mobile-icon">
+                            <i class="fa-solid fa-building"></i>
+                        </span>
+
+                        <span>Quem Somos</span>
+
+                        <i class="fa-solid fa-chevron-right nav__mobile-arrow"></i>
+
+                    </a>
+
+
+                    <a href="index.html#servicos" class="nav__mobile-link">
+
+                        <span class="nav__mobile-icon">
+                            <i class="fa-solid fa-layer-group"></i>
+                        </span>
+
+                        <span>Serviços</span>
+
+                        <i class="fa-solid fa-chevron-right nav__mobile-arrow"></i>
+
+                    </a>
+
+
+                    <a href="index.html#para-quem" class="nav__mobile-link">
+
+                        <span class="nav__mobile-icon">
+                            <i class="fa-solid fa-users"></i>
+                        </span>
+
+                        <span>Para quem</span>
+
+                        <i class="fa-solid fa-chevron-right nav__mobile-arrow"></i>
+
+                    </a>
+
+
+                    <a href="index.html#diferenciais" class="nav__mobile-link">
+
+                        <span class="nav__mobile-icon">
+                            <i class="fa-solid fa-star"></i>
+                        </span>
+
+                        <span>Diferenciais</span>
+
+                        <i class="fa-solid fa-chevron-right nav__mobile-arrow"></i>
+
+                    </a>
+
+
+                    <a href="blog.html" class="nav__mobile-link active">
+
+                        <span class="nav__mobile-icon">
+                            <i class="fa-solid fa-newspaper"></i>
+                        </span>
+
+                        <span>Conteúdos e Dicas</span>
+
+                        <i class="fa-solid fa-chevron-right nav__mobile-arrow"></i>
+
+                    </a>
+
+
+                    <a href="index.html#contato" class="nav__mobile-link">
+
+                        <span class="nav__mobile-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </span>
+
+                        <span>Contato</span>
+
+                        <i class="fa-solid fa-chevron-right nav__mobile-arrow"></i>
+
+                    </a>
+
+
+                    <a href="index.html#faq" class="nav__mobile-link">
+
+                        <span class="nav__mobile-icon">
+                            <i class="fa-solid fa-circle-question"></i>
+                        </span>
+
+                        <span>Perguntas Frequentes</span>
+
+                        <i class="fa-solid fa-chevron-right nav__mobile-arrow"></i>
+
+                    </a>
+
+                </nav>
+
+
+                <!-- CONTATO -->
+                <div class="nav__drawer-footer">
+
+                    <div class="nav__contact-card">
+
+                        <div class="nav__contact-card-icon">
+                            <i class="fa-solid fa-headset"></i>
+                        </div>
+
+                        <div class="nav__contact-card-content">
+
+                            <strong>Precisa de ajuda?</strong>
+
+                            <p>
+                                Estamos prontos para atender você.
+                            </p>
+
+                        </div>
+
+                        <a
+                            href="https://wa.me/5585999443180"
+                            class="nav__drawer-cta"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+
+                            <i class="fa-brands fa-whatsapp"></i>
+
+                            Fale pelo WhatsApp
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                    <p class="nav__drawer-copy">
+                        © 2026 RedeBrazil. Todos os direitos reservados.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+
+    <!-- ========================================
+         CONTEÚDO PRINCIPAL DO ARTIGO
+    ======================================== -->
+
+    <main class="article-page">
+
+
+        <!-- CAMINHO DE NAVEGAÇÃO -->
+        <div class="article-breadcrumb">
+
+            <a href="index.html">
+                Início
+            </a>
+
+            <i class="fa-solid fa-chevron-right"></i>
+
+            <a href="blog.html">
+                Conteúdos e Dicas
+            </a>
+
+            <i class="fa-solid fa-chevron-right"></i>
+
+            <span>Artigo</span>
+
+        </div>
+
+
+        <!-- CABEÇALHO DO ARTIGO -->
+        <header class="article-header">
+
+            <span class="article-category">
+                DOMICÍLIO FISCAL
+            </span>
+
+            <h1 class="article-title">
+                Diferença entre Endereço Fiscal e Endereço Comercial
+            </h1>
+
+            <p class="article-description">
+                Entenda quando utilizar cada modalidade e descubra qual é a melhor opção para estruturar sua empresa de serviços.
+            </p>
+
+
+            <!-- INFORMAÇÕES DA PUBLICAÇÃO -->
+            <div class="article-meta">
+
+                <div class="article-meta__author">
+
+                    <div class="article-meta__icon">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <div>
+                        <span>Publicado por</span>
+                        <strong>Equipe RedeBrazil</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="article-meta__date">
+
+                    <i class="fa-regular fa-calendar"></i>
+
+                    <span>10 de dezembro de 2026</span>
+
+                </div>
+
+
+                <div class="article-meta__reading">
+
+                    <i class="fa-regular fa-clock"></i>
+
+                    <span>5 min de leitura</span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- IMAGEM DE DESTAQUE -->
+        <figure class="article-cover">
+
+            <img
+                src="../assets/img/endereco-fiscal.jpg"
+                alt="Ambiente profissional de escritório"
+            >
+
+        </figure>
+
+
+        <!-- CORPO DO ARTIGO -->
+        <div class="article-layout">
+
+
+            <!-- CONTEÚDO -->
+            <article class="article-content" id="articleContent">
+
+
+                <!-- INTRODUÇÃO -->
+                <div class="article-introduction">
+
+                    <p>
+                        Ao abrir uma empresa ou organizar a estrutura de um negócio, é comum surgirem dúvidas sobre a diferença entre endereço fiscal e endereço comercial.
+                    </p>
+
+                    <p>
+                        Embora os dois estejam relacionados à identificação da empresa, cada modalidade possui uma finalidade específica. Entender essa diferença é importante para escolher uma solução adequada às necessidades do seu negócio.
+                    </p>
+
+                </div>
+
+
+                <!-- SEÇÃO 1 -->
+                <section class="article-section">
+
+                    <h2>
+                        O que é endereço fiscal?
+                    </h2>
+
+                    <p>
+                        O endereço fiscal é aquele utilizado para identificar oficialmente a localização da empresa perante os órgãos públicos e registros relacionados ao CNPJ, observadas as regras aplicáveis à atividade exercida.
+                    </p>
+
+                    <p>
+                        Ele pode ser necessário durante o processo de abertura, alteração cadastral e regularização de uma empresa.
+                    </p>
+
+                </section>
+
+
+                <!-- SEÇÃO 2 -->
+                <section class="article-section">
+
+                    <h2>
+                        O que é endereço comercial?
+                    </h2>
+
+                    <p>
+                        O endereço comercial é utilizado para apresentar a localização profissional de uma empresa perante clientes, fornecedores e parceiros.
+                    </p>
+
+                    <p>
+                        Ele pode aparecer em cartões de visita, propostas comerciais, contratos, materiais institucionais e canais de comunicação do negócio.
+                    </p>
+
+                </section>
+
+
+                <!-- SEÇÃO 3 -->
+                <section class="article-section">
+
+                    <h2>
+                        Quais são as principais diferenças?
+                    </h2>
+
+                    <p>
+                        A principal diferença está na finalidade de cada endereço. Enquanto o fiscal está relacionado à identificação cadastral da empresa, o comercial está associado à sua apresentação profissional.
+                    </p>
+
+
+                    <ul>
+
+                        <li>
+                            <strong>Endereço fiscal:</strong>
+                            utilizado para fins cadastrais e fiscais, conforme a legislação aplicável.
+                        </li>
+
+                        <li>
+                            <strong>Endereço comercial:</strong>
+                            utilizado para identificação e comunicação profissional.
+                        </li>
+
+                        <li>
+                            <strong>Escritório virtual:</strong>
+                            pode reunir diferentes soluções de estrutura empresarial em um único serviço.
+                        </li>
+
+                    </ul>
+
+                </section>
+
+
+                <!-- SEÇÃO 4 -->
+                <section class="article-section">
+
+                    <h2>
+                        Qual opção é ideal para sua empresa?
+                    </h2>
+
+                    <p>
+                        A escolha depende da atividade exercida, das exigências de registro e das necessidades de apresentação e operação do negócio.
+                    </p>
+
+                    <p>
+                        Para profissionais liberais e empresas prestadoras de serviços, soluções de escritório virtual podem oferecer uma estrutura empresarial sem a necessidade de manter uma sala comercial própria.
+                    </p>
+
+                </section>
+
+
+                <!-- CONCLUSÃO -->
+                <section class="article-section">
+
+                    <h2>
+                        Conclusão
+                    </h2>
+
+                    <p>
+                        Compreender a diferença entre endereço fiscal e comercial ajuda a tomar decisões mais conscientes na organização da empresa.
+                    </p>
+
+                    <p>
+                        Antes de contratar qualquer solução, verifique se ela atende às exigências da sua atividade e às necessidades do seu negócio.
+                    </p>
+
+                </section>
+
+
+                <!-- COMPARTILHAMENTO -->
+                <div class="article-share">
+
+                    <span>Compartilhe este artigo:</span>
+
+                    <div class="article-share__links">
+
+                        <a href="#"
+                           aria-label="Compartilhar no WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+
+                        <a href="#"
+                           aria-label="Compartilhar no Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#"
+                           aria-label="Compartilhar no LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+
+                        <button
+                            type="button"
+                            id="copyArticleLink"
+                            aria-label="Copiar link do artigo"
+                        >
+                            <i class="fa-solid fa-link"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+            </article>
+
+
+            <!-- BARRA LATERAL -->
+            <aside class="article-sidebar">
+
+
+                <!-- SOBRE A REDEBRAZIL -->
+                <div class="article-sidebar__card">
+
+                    <span class="article-sidebar__eyebrow">
+                        SOBRE NÓS
+                    </span>
+
+                    <h3>
+                        Conheça a RedeBrazil
+                    </h3>
+
+                    <p>
+                        Soluções de escritório virtual e endereço fiscal para profissionais liberais e empresas prestadoras de serviços em Fortaleza.
+                    </p>
+
+                    <a href="index.html#quem-somos">
+                        Conheça nossa empresa
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <!-- CTA -->
+                <div class="article-sidebar__contact">
+
+                    <div class="article-sidebar__contact-icon">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+
+                    <h3>
+                        Precisa de uma estrutura para sua empresa?
+                    </h3>
+
+                    <p>
+                        Converse com nossa equipe e conheça nossas soluções.
+                    </p>
+
+                    <a
+                        href="https://wa.me/5585999443180"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <i class="fa-brands fa-whatsapp"></i>
+                        Fale conosco
+                    </a>
+
+                </div>
+
+
+            </aside>
+
+
+        </div>
+
+
+        <!-- ========================================
+             ARTIGOS RELACIONADOS
+        ======================================== -->
+
+        <section class="related-articles">
+
+            <div class="related-articles__header">
+
+                <span>CONTINUE EXPLORANDO</span>
+
+                <h2>
+                    Você também pode gostar
+                </h2>
+
+            </div>
+
+
+            <div class="related-articles__grid">
+
+
+                <!-- ARTIGO RELACIONADO 1 -->
+                <article class="related-card">
+
+                    <a href="artigo.html" class="related-card__image">
+
+                        <img
+                            src="../assets/img/abrir-empresa (1).jpg"
+                            alt="Profissionais em reunião empresarial"
+                            loading="lazy"
+                        >
+
+                    </a>
+
+                    <div class="related-card__content">
+
+                        <span>FORMALIZAÇÃO</span>
+
+                        <h3>
+                            Como abrir empresa prestadora de serviços sem alugar sala
+                        </h3>
+
+                        <a href="artigo.html">
+                            Ler artigo
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ARTIGO RELACIONADO 2 -->
+                <article class="related-card">
+
+                    <a href="artigo.html" class="related-card__image">
+
+                        <img
+                            src="../assets/img/escritorio-virtual.jpg"
+                            alt="Ambiente de escritório moderno"
+                            loading="lazy"
+                        >
+
+                    </a>
+
+                    <div class="related-card__content">
+
+                        <span>ESTRUTURA</span>
+
+                        <h3>
+                            5 vantagens do Escritório Virtual para negócios profissionais
+                        </h3>
+
+                        <a href="artigo.html">
+                            Ler artigo
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- ========================================
+         CTA FINAL
+    ======================================== -->
+
+    <section class="article-final-cta">
+
+        <div class="article-final-cta__content">
+
+            <span>
+                REDEBRAZIL
+            </span>
+
+            <h2>
+                Estruture seu negócio com mais
+                <strong>profissionalismo e praticidade.</strong>
+            </h2>
+
+            <p>
+                Conheça nossas soluções de endereço fiscal, endereço comercial e escritório virtual em Fortaleza.
+            </p>
+
+            <a
+                href="https://wa.me/5585999443180"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <i class="fa-brands fa-whatsapp"></i>
+                Fale com nossa equipe
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================================
+         FOOTER - REDEBRAZIL
+    ======================================== -->
+
+    <footer class="footer">
+
+        <div class="footer__container">
+
+            <div class="footer__grid">
+
+
+                <!-- COLUNA 1 - MARCA -->
+                <div class="footer__brand">
+
+                    <a href="index.html#inicio" class="footer__logo">
+
+                        <img
+                            src="../assets/logo1-branca.png"
+                            alt="REDEBRAZIL - Página inicial"
+                        >
+
+                    </a>
+
+                    <p class="footer__description">
+                        Escritório virtual e endereço fiscal em Fortaleza dedicado a profissionais liberais e empresas prestadoras de serviços.
+                    </p>
+
+
+                    <div class="footer__social">
+
+                        <a
+                            href="https://www.instagram.com/redebrazil_/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Instagram da RedeBrazil"
+                        >
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a
+                            href="#"
+                            aria-label="LinkedIn da RedeBrazil"
+                        >
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+
+                        <a
+                            href="https://wa.me/5585999443180"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="WhatsApp da RedeBrazil"
+                        >
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- COLUNA 2 - NAVEGAÇÃO -->
+                <div class="footer__column">
+
+                    <h3 class="footer__title">
+                        Navegação
+                    </h3>
+
+                    <nav class="footer__links">
+
+                        <a href="index.html#inicio">Início</a>
+                        <a href="index.html#quem-somos">Quem Somos</a>
+                        <a href="index.html#servicos">Serviços</a>
+                        <a href="index.html#para-quem">Para quem</a>
+                        <a href="index.html#diferenciais">Diferenciais</a>
+                        <a href="blog.html">Conteúdos e Dicas</a>
+
+                    </nav>
+
+                </div>
+
+
+                <!-- COLUNA 3 - SERVIÇOS -->
+                <div class="footer__column">
+
+                    <h3 class="footer__title">
+                        Nossos serviços
+                    </h3>
+
+                    <nav class="footer__links">
+
+                        <a href="index.html#servicos">Endereço Fiscal</a>
+                        <a href="index.html#servicos">Endereço Comercial</a>
+                        <a href="index.html#servicos">Escritório Virtual</a>
+                        <a href="index.html#servicos">Gestão de Correspondências</a>
+                        <a href="index.html#servicos">Formalização de Empresas</a>
+
+                    </nav>
+
+                </div>
+
+
+                <!-- COLUNA 4 - CONTATO -->
+                <div class="footer__column">
+
+                    <h3 class="footer__title">
+                        Entre em contato
+                    </h3>
+
+                    <div class="footer__contact-list">
+
+                        <a href="https://wa.me/5585999443180">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            WhatsApp
+                        </a>
+
+                        <a href="https://www.instagram.com/redebrazil_/">
+                            <i class="fa-brands fa-instagram"></i>
+                            Instagram
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- RODAPÉ INFERIOR -->
+            <div class="footer__bottom-container">
+
+                <p>
+                    © 2026 RedeBrazil. Todos os direitos reservados.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="../script/script.js"></script>
+    <script src="../script/artigo.js"></script>
+
+</body>
+
+</html>
