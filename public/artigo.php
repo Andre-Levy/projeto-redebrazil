@@ -413,7 +413,7 @@ try {
         <!-- CAMINHO DE NAVEGAÇÃO -->
         <div class="article-breadcrumb">
 
-            <a href="index.html">
+            <a href="../index.php">
                 Início
             </a>
 
@@ -494,7 +494,7 @@ try {
                         Soluções de escritório virtual e endereço fiscal para profissionais liberais e empresas prestadoras de serviços em Fortaleza.
                     </p>
 
-                    <a href="index.html#quem-somos">
+                    <a href="../index.php#quem-somos">
                         Conheça nossa empresa
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>

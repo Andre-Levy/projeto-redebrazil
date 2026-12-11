@@ -99,14 +99,14 @@ VARIÁVEIS CORES DA REDEBRAZIL
 
     background: rgba(8, 65, 94, 0.548);
 
-    border: 1px solid rgba(255, 255, 255, 0.13);
+    border: 1px solid rgba(255, 255, 255, 0.164);
     border-radius: 18px;
 
     box-shadow:
         0 10px 35px rgba(0, 0, 0, 0.12),
         inset 0 1px 0 rgba(255, 255, 255, 0.04);
 
-    backdrop-filter: blur(16px);
+    backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(16px);
 
 }
