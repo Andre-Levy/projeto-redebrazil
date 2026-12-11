@@ -81,13 +81,15 @@ function escaparHome($valor)
                 Conteúdos e Dicas
             </a>
 
+            <a href="#faq" class="nav__link">
+                FAQ
+            </a>
+
             <a href="#contato" class="nav__link">
                 Contato
             </a>
 
-            <a href="#faq" class="nav__link">
-                FAQ
-            </a>
+            
 
         </nav>
 
@@ -217,14 +219,6 @@ function escaparHome($valor)
                     <i class="fa-solid fa-chevron-right nav__mobile-arrow"
                        aria-hidden="true"></i>
                 </a>
-                <a href="#contato" class="nav__mobile-link">
-                    <span class="nav__mobile-icon">
-                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
-                    </span>
-                    <span>Contato</span>
-                    <i class="fa-solid fa-chevron-right nav__mobile-arrow"
-                       aria-hidden="true"></i>
-                </a>
                 <a href="#faq" class="nav__mobile-link">
                     <span class="nav__mobile-icon">
                         <i class="fa-solid fa-circle-question" aria-hidden="true"></i>
@@ -233,6 +227,15 @@ function escaparHome($valor)
                     <i class="fa-solid fa-chevron-right nav__mobile-arrow"
                        aria-hidden="true"></i>
                 </a>
+                <a href="#contato" class="nav__mobile-link">
+                    <span class="nav__mobile-icon">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                    </span>
+                    <span>Contato</span>
+                    <i class="fa-solid fa-chevron-right nav__mobile-arrow"
+                       aria-hidden="true"></i>
+                </a>
+                
             </nav>
             <!-- RODAPÉ DO MENU -->
             <div class="nav__drawer-footer">
@@ -1376,7 +1379,7 @@ function escaparHome($valor)
                     </a>
 
                     <a
-                        href="#"
+                        href="https://www.linkedin.com/company/redebrazil/"
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label="LinkedIn da REDEBRAZIL"
@@ -1494,12 +1497,12 @@ function escaparHome($valor)
 
                     <!-- E-MAIL -->
 
-                    <a href="mailto:contato@redebrasil.com.br">
+                    <a href="mailto:atendimento@redebrazil.com.br">
 
                         <i class="fa-solid fa-envelope"></i>
 
                         <span>
-                            contato@redebrazil.com.br
+                            atendimento@redebrazil.com.br
                         </span>
 
                     </a>
@@ -1517,7 +1520,7 @@ function escaparHome($valor)
 
                         <span>
                             Rua João Carvalho, 800 —
-                            Aldeota, Fortaleza/CE
+                            Aldeota, Sala 1009, FortalezaCE
                         </span>
 
                     </a>

@@ -75,6 +75,8 @@ mobileLinks.forEach(link => {
 });
 
 
+
+
 // FECHAR COM ESC
 
 document.addEventListener("keydown", event => {
@@ -222,3 +224,156 @@ document.addEventListener("keydown", event => {
     }
 
 
+
+/* ========================================
+   NAVEGAÇÃO COM ROLAGEM SUAVE
+======================================== */
+
+document.addEventListener("click", function (event) {
+
+    const link = event.target.closest('a[href^="#"]');
+
+    if (!link) return;
+
+    const targetId = link.getAttribute("href");
+
+    if (!targetId || targetId === "#") return;
+
+    const target = document.querySelector(targetId);
+
+    if (!target) return;
+
+    event.preventDefault();
+
+    // Fecha o menu mobile, se estiver aberto
+    if (document.body.classList.contains("menu-open")) {
+        toggleMenu(false);
+    }
+
+    // Aguarda o fechamento do menu antes de calcular a posição
+    requestAnimationFrame(() => {
+
+        const header = document.querySelector(".site-header");
+
+        const headerHeight = header
+            ? header.getBoundingClientRect().height
+            : 0;
+
+        const targetPosition =
+            target.getBoundingClientRect().top +
+            window.scrollY -
+            headerHeight -
+            20;
+
+        window.scrollTo({
+            top: targetPosition,
+            behavior: "smooth"
+        });
+
+        history.replaceState(null, "", targetId);
+
+    });
+
+}, true);
+
+
+
+/* ========================================
+   INDICADOR ATIVO DO MENU AO ROLAR A PÁGINA
+======================================== */
+
+const navHeader = document.querySelector(".site-header");
+
+const navIndicatorLinks = document.querySelectorAll(
+    ".nav__link, .nav__mobile-link"
+);
+
+// Identifica as seções que possuem links correspondentes no menu
+const navSections = Array.from(
+    document.querySelectorAll("section[id]")
+).filter(section => {
+
+    return Array.from(navIndicatorLinks).some(link => {
+        return link.getAttribute("href") === `#${section.id}`;
+    });
+
+});
+
+let navUpdatePending = false;
+
+
+// ATUALIZA O ITEM ATIVO
+function atualizarIndicadorMenu() {
+
+    navUpdatePending = false;
+
+    if (!navSections.length) return;
+
+    const headerHeight = navHeader
+        ? navHeader.getBoundingClientRect().height
+        : 0;
+
+    // Linha imaginária que determina a seção atual
+    const activationLine = headerHeight + 80;
+
+    let currentSection = navSections[0];
+
+    navSections.forEach(section => {
+
+        if (section.getBoundingClientRect().top <= activationLine) {
+            currentSection = section;
+        }
+
+    });
+
+    // Garante que a última seção seja ativada ao chegar ao final da página
+    if (
+        window.innerHeight + window.scrollY >=
+        document.documentElement.scrollHeight - 2
+    ) {
+        currentSection = navSections[navSections.length - 1];
+    }
+
+    // Atualiza os dois menus simultaneamente
+    navIndicatorLinks.forEach(link => {
+
+        const isActive =
+            link.getAttribute("href") === `#${currentSection.id}`;
+
+        link.classList.toggle("active", isActive);
+
+        if (isActive) {
+            link.setAttribute("aria-current", "location");
+        } else {
+            link.removeAttribute("aria-current");
+        }
+
+    });
+
+}
+
+
+// EVITA EXECUTAR VÁRIAS ATUALIZAÇÕES AO MESMO TEMPO
+function agendarAtualizacaoMenu() {
+
+    if (navUpdatePending) return;
+
+    navUpdatePending = true;
+
+    requestAnimationFrame(atualizarIndicadorMenu);
+
+}
+
+
+// ACOMPANHA A ROLAGEM
+window.addEventListener("scroll", agendarAtualizacaoMenu, {
+    passive: true
+});
+
+window.addEventListener("resize", agendarAtualizacaoMenu);
+
+window.addEventListener("load", agendarAtualizacaoMenu);
+
+
+// ATUALIZA AO CARREGAR O SITE
+agendarAtualizacaoMenu();

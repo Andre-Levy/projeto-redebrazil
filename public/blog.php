@@ -641,52 +641,12 @@ ksort($categorias, SORT_NATURAL | SORT_FLAG_CASE);
 
 
                         <!-- PAGINAÇÃO -->
-                        <nav class="blog-pagination" aria-label="Paginação dos artigos">
-
-                            <button
-                                type="button"
-                                class="blog-pagination__arrow"
-                                aria-label="Página anterior"
-                                disabled
-                            >
-                                <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
-                            </button>
-
-                            <button
-                                type="button"
-                                class="blog-pagination__number active"
-                                aria-current="page"
-                            >
-                                1
-                            </button>
-
-                            <button
-                                type="button"
-                                class="blog-pagination__number"
-                            >
-                                2
-                            </button>
-
-                            <button
-                                type="button"
-                                class="blog-pagination__number"
-                            >
-                                3
-                            </button>
-
-                            <span class="blog-pagination__dots">
-                                ...
-                            </span>
-
-                            <button
-                                type="button"
-                                class="blog-pagination__arrow"
-                                aria-label="Próxima página"
-                            >
-                                <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-                            </button>
-
-                        </nav>
+                         <nav
+                            class="blog-pagination"
+                            id="blogPagination"
+                            aria-label="Paginação dos artigos"
+                        >
+</nav>
 
                     </div>
 
@@ -841,14 +801,32 @@ ksort($categorias, SORT_NATURAL | SORT_FLAG_CASE);
                 <a href="../index.php#contato">Contato</a>
 
             </div>
+        </div>
 
-            <span class="blog-footer__copy">
-                © 2026 RedeBrazil. Todos os direitos reservados.
-            </span>
+        <div class="footer__bottom">
+
+        <div class="footer__bottom-container">
+
+            <p class="footer__copyright">
+                © 2026 REDEBRAZIL. Todos os direitos reservados.
+            </p>
+
+            <div class="footer__security">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <span>
+                    Site seguro protegido com certificado SSL.
+                </span>
+
+            </div>
 
         </div>
 
+    </div>
+
     </footer>
+
 
 
     <!-- ========================================

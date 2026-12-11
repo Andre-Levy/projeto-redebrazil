@@ -18,9 +18,24 @@ body {
     
 }
 
+/* ========================================
+   ROLAGEM SUAVE DA PÁGINA
+======================================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Evita que o menu fixo cubra as seções */
+
+section[id] {
+    scroll-margin-top: 120px;
+}
+
 a {
     text-decoration: none;
 }
+
 
 
 

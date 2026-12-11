@@ -825,6 +825,83 @@
 }
 
 
+/* =========================================
+   14. RODAPÉ
+========================================= */
+
+.blog-footer {
+    width: 100%;
+    padding: 55px 0 30px;
+
+    color: var(--blog-branco);
+    background: #002E48;
+}
+
+
+.blog-footer__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 88%;
+    max-width: 1250px;
+
+    margin: 0 auto;
+    text-align: center;
+}
+
+
+.blog-footer__logo {
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+
+.blog-footer__logo img {
+    width: 180px;
+    max-height: 65px;
+
+    object-fit: contain;
+}
+
+
+.blog-footer__container > p {
+    margin: 0 0 27px;
+
+    color: rgba(255, 255, 255, 0.7);
+
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+.blog-footer__links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+
+    margin-bottom: 30px;
+}
+
+
+.blog-footer__links a {
+    color: rgba(255, 255, 255, 0.8);
+
+    font-size: 11px;
+    font-weight: 500;
+
+    transition: color var(--blog-transicao);
+}
+
+
+.blog-footer__links a:hover {
+    color: #A9D4E7;
+}
+
+
+
+
 /* ========================================
    RESPONSIVIDADE - NOTEBOOK
 ======================================== */

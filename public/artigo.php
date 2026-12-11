@@ -615,144 +615,59 @@ try {
     </section>
 
 
-    <!-- ========================================
-         FOOTER - REDEBRAZIL
+     <!-- ========================================
+         RODAPÉ
     ======================================== -->
 
-    <footer class="footer">
+    <footer class="blog-footer">
 
-        <div class="footer__container">
+        <div class="blog-footer__container">
 
-            <div class="footer__grid">
+            <a href="../index.php#inicio" class="blog-footer__logo">
+                <img src="../assets/logo1-branca.png" alt="RedeBrazil">
+            </a>
 
+            <p>
+                Estrutura empresarial profissional para quem presta serviços.
+            </p>
 
-                <!-- COLUNA 1 - MARCA -->
-                <div class="footer__brand">
+            <div class="blog-footer__links">
 
-                    <a href="index.html#inicio" class="footer__logo">
+                <a href="../index.php#inicio">Início</a>
 
-                        <img
-                            src="../assets/logo1-branca.png"
-                            alt="REDEBRAZIL - Página inicial"
-                        >
+                <a href="../index.php#servicos">Serviços</a>
 
-                    </a>
+                <a href="blog.php">Conteúdos e Dicas</a>
 
-                    <p class="footer__description">
-                        Escritório virtual e endereço fiscal em Fortaleza dedicado a profissionais liberais e empresas prestadoras de serviços.
-                    </p>
-
-
-                    <div class="footer__social">
-
-                        <a
-                            href="https://www.instagram.com/redebrazil_/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            aria-label="Instagram da RedeBrazil"
-                        >
-                            <i class="fa-brands fa-instagram"></i>
-                        </a>
-
-                        <a
-                            href="#"
-                            aria-label="LinkedIn da RedeBrazil"
-                        >
-                            <i class="fa-brands fa-linkedin-in"></i>
-                        </a>
-
-                        <a
-                            href="https://wa.me/5585999443180"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            aria-label="WhatsApp da RedeBrazil"
-                        >
-                            <i class="fa-brands fa-whatsapp"></i>
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <!-- COLUNA 2 - NAVEGAÇÃO -->
-                <div class="footer__column">
-
-                    <h3 class="footer__title">
-                        Navegação
-                    </h3>
-
-                    <nav class="footer__links">
-
-                        <a href="index.html#inicio">Início</a>
-                        <a href="index.html#quem-somos">Quem Somos</a>
-                        <a href="index.html#servicos">Serviços</a>
-                        <a href="index.html#para-quem">Para quem</a>
-                        <a href="index.html#diferenciais">Diferenciais</a>
-                        <a href="blog.php">Conteúdos e Dicas</a>
-
-                    </nav>
-
-                </div>
-
-
-                <!-- COLUNA 3 - SERVIÇOS -->
-                <div class="footer__column">
-
-                    <h3 class="footer__title">
-                        Nossos serviços
-                    </h3>
-
-                    <nav class="footer__links">
-
-                        <a href="index.html#servicos">Endereço Fiscal</a>
-                        <a href="index.html#servicos">Endereço Comercial</a>
-                        <a href="index.html#servicos">Escritório Virtual</a>
-                        <a href="index.html#servicos">Gestão de Correspondências</a>
-                        <a href="index.html#servicos">Formalização de Empresas</a>
-
-                    </nav>
-
-                </div>
-
-
-                <!-- COLUNA 4 - CONTATO -->
-                <div class="footer__column">
-
-                    <h3 class="footer__title">
-                        Entre em contato
-                    </h3>
-
-                    <div class="footer__contact-list">
-
-                        <a href="https://wa.me/5585999443180">
-                            <i class="fa-brands fa-whatsapp"></i>
-                            WhatsApp
-                        </a>
-
-                        <a href="https://www.instagram.com/redebrazil_/">
-                            <i class="fa-brands fa-instagram"></i>
-                            Instagram
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-            </div>
-
-
-            <!-- RODAPÉ INFERIOR -->
-            <div class="footer__bottom-container">
-
-                <p>
-                    © 2026 RedeBrazil. Todos os direitos reservados.
-                </p>
+                <a href="../index.php#contato">Contato</a>
 
             </div>
 
         </div>
+
+        <div class="footer__bottom">
+
+            <div class="footer__bottom-container">
+
+            <p class="footer__copyright">
+                © 2026 REDEBRAZIL. Todos os direitos reservados.
+            </p>
+
+            <div class="footer__security">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <span>
+                    Site seguro protegido com certificado SSL.
+                </span>
+
+            </div>
+
+    </div>
+
+        </div>
+
+
 
     </footer>
 
